@@ -3,19 +3,20 @@ My personal blog using issues and GitHub Actions (Thanks to [Gitblog](https://gi
 [RSS Feed](https://raw.githubusercontent.com/myccnn/tuix40/master/feed.xml)
 
 ## 最近更新
+- [2026-11-25 黎志英传](https://github.com/myccnn/tuix40/issues/71)--2026-12-02
 - [2026-11-15 The Broken China Dream](https://github.com/myccnn/tuix40/issues/70)--2026-11-15
 - ["Originally, I just made this Mbappé meme to make my friends laugh."](https://github.com/myccnn/tuix40/issues/68)--2026-11-04
 - [Please, study history thoroughly](https://github.com/myccnn/tuix40/issues/67)--2026-10-27
 - [2026-09-27 吃佛](https://github.com/myccnn/tuix40/issues/66)--2026-09-28
-- [2026-09-08 唯红花绽放](https://github.com/myccnn/tuix40/issues/65)--2026-09-27
 ## 书
+- [2026-11-25 黎志英传](https://github.com/myccnn/tuix40/issues/71)--2026-12-02
 - [2026-11-15 The Broken China Dream](https://github.com/myccnn/tuix40/issues/70)--2026-11-15
 - [2026-09-27 吃佛](https://github.com/myccnn/tuix40/issues/66)--2026-09-28
 - [2026-09-08 唯红花绽放](https://github.com/myccnn/tuix40/issues/65)--2026-09-27
 - [2026-08-28 自由的窄廊](https://github.com/myccnn/tuix40/issues/64)--2026-09-27
-- [2026-07-10 我们最幸福](https://github.com/myccnn/tuix40/issues/63)--2026-07-31
 <details><summary>显示更多</summary>
 
+- [2026-07-10 我们最幸福](https://github.com/myccnn/tuix40/issues/63)--2026-07-31
 - [2026-06-23 别江](https://github.com/myccnn/tuix40/issues/62)--2026-07-09
 - [2026-06-11 制度基因](https://github.com/myccnn/tuix40/issues/61)--2026-06-21
 - [2026-04-10 只是为了好玩](https://github.com/myccnn/tuix40/issues/60)--2026-04-11
