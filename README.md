@@ -3,11 +3,11 @@ My personal blog using issues and GitHub Actions (Thanks to [Gitblog](https://gi
 [RSS Feed](https://raw.githubusercontent.com/myccnn/tuix40/master/feed.xml)
 
 ## 最近更新
+- [图的就是老百姓](https://github.com/myccnn/tuix40/issues/73)--2026-12-03
+- [The right question](https://github.com/myccnn/tuix40/issues/72)--2026-12-02
 - [2026-11-25 黎志英传](https://github.com/myccnn/tuix40/issues/71)--2026-12-02
 - [2026-11-15 The Broken China Dream](https://github.com/myccnn/tuix40/issues/70)--2026-11-15
 - ["Originally, I just made this Mbappé meme to make my friends laugh."](https://github.com/myccnn/tuix40/issues/68)--2026-11-04
-- [Please, study history thoroughly](https://github.com/myccnn/tuix40/issues/67)--2026-10-27
-- [2026-09-27 吃佛](https://github.com/myccnn/tuix40/issues/66)--2026-09-28
 ## 书
 - [2026-11-25 黎志英传](https://github.com/myccnn/tuix40/issues/71)--2026-12-02
 - [2026-11-15 The Broken China Dream](https://github.com/myccnn/tuix40/issues/70)--2026-11-15
@@ -79,6 +79,7 @@ My personal blog using issues and GitHub Actions (Thanks to [Gitblog](https://gi
 </details>
 
 ## 古拉格的思念
+- [图的就是老百姓](https://github.com/myccnn/tuix40/issues/73)--2026-12-03
 - ["Originally, I just made this Mbappé meme to make my friends laugh."](https://github.com/myccnn/tuix40/issues/68)--2026-11-04
 - [Please, study history thoroughly](https://github.com/myccnn/tuix40/issues/67)--2026-10-27
 
@@ -89,6 +90,7 @@ My personal blog using issues and GitHub Actions (Thanks to [Gitblog](https://gi
 - [网飞版《三体》](https://github.com/myccnn/tuix40/issues/16)--2024-04-05
 
 ## 云在青天
+- [The right question](https://github.com/myccnn/tuix40/issues/72)--2026-12-02
 - [鸭绿江的救赎](https://github.com/myccnn/tuix40/issues/35)--2024-07-14
 - [GitHub长存](https://github.com/myccnn/tuix40/issues/14)--2024-03-25
 - [从hexo到github issue](https://github.com/myccnn/tuix40/issues/2)--2024-03-23
